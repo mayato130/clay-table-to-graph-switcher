@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+      
+      body {
+        width: 320px;
+        padding: 20px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+        margin: 0;
+        background: #ffffff;
+      }
+      
+      h1 {
+        font-size: 18px;
+        margin: 0 0 20px 0;
+        color: #333;
+        font-weight: 600;
+        text-align: center;
+      }
+      
+      .button-container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      
+      button {
+        padding: 14px 20px;
+        background: #5B4FFF;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 600;
+        transition: all 0.2s;
+        box-shadow: 0 2px 4px rgba(91, 79, 255, 0.2);
+      }
+      
+      button:hover {
+        background: #4A3FDD;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(91, 79, 255, 0.3);
+      }
+      
+      button:active {
+        background: #3930BB;
+        transform: translateY(0);
+        box-shadow: 0 1px 2px rgba(91, 79, 255, 0.2);
+      }
+      
+      button:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+      }
+      
+      .error {
+        display: none;
+        color: #DC2626;
+        font-size: 13px;
+        padding: 12px;
+        background: #FEE2E2;
+        border: 1px solid #fecaca;
+        border-radius: 8px;
+        margin-top: 12px;
+        text-align: center;
+        font-weight: 500;
+      }
+      
+      .success {
+        display: none;
+        color: #059669;
+        font-size: 13px;
+        padding: 12px;
+        background: #d1fae5;
+        border: 1px solid #86efac;
+        border-radius: 8px;
+        margin-top: 12px;
+        text-align: center;
+        font-weight: 500;
+      }
+      
+      .icon {
+        font-size: 24px;
+        margin-bottom: 8px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>📊 Clay Table ↔️ Graph</h1>
+    
+    <div class="button-container">
+      <button id="switchButton">
+        <span class="icon">🔄</span>
+        Switch to Graph View
+      </button>
+    </div>
+    
+    <div id="error" class="error"></div>
+    <div id="success" class="success"></div>
+    
+    <script src="popup.js"></script>
+  </body>
+</html>
+
